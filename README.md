@@ -653,4 +653,3 @@ npm run build --prefix desktop
 
 本仓库采用 [MIT License](LICENSE)。
 
-**作者：** Simon 林 · X [@linsizhen](https://x.com/linsizhen) · 邮箱：[simonlin0423@gmail.com](mailto:simonlin0423@gmail.com)
