@@ -660,4 +660,3 @@ and compliance with each data source's terms.
 
 This repository is licensed under the [MIT License](LICENSE).
 
-**Author:** Simon Lin · X [@linsizhen](https://x.com/linsizhen) · Email: [simonlin0423@gmail.com](mailto:simonlin0423@gmail.com)
